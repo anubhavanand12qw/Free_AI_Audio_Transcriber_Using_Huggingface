@@ -1,0 +1,6 @@
+gradio_client
+numpy
+python-dotenv
+sounddevice
+soundfile
+streamlit
